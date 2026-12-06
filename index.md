@@ -36,3 +36,5 @@ Projects in progress, check back soon!
 [LinkedIn](https://www.linkedin.com/in/yasmine-o-/)
 
 [GitHub](https://github.com/ConfusedChairman)
+
+[Resume](<./DS Class Resume Revised Redacted.pdf>)
