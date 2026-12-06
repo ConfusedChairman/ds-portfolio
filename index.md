@@ -37,4 +37,4 @@ Projects in progress, check back soon!
 
 [GitHub](https://github.com/ConfusedChairman)
 
-[Resume](<./DS Class Resume Revised Redacted.pdf>)
+[Resume](<./DS Class Resume 2026 Revised Redacted.pdf>)
